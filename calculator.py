@@ -11,13 +11,9 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
-    if b == 0:
-        return "Error: cannot divide by zero"
     return a / b
 
 def modulus(a, b):
-    if b == 0:
-        return "Error: cannot divide by zero"
     return a % b
 
 def main():
@@ -38,7 +34,12 @@ def main():
         except ValueError:
             print("Please enter valid numbers.")
             continue
-        print("Result:", operations[choice](a, b))
+        try:
+            result = operations[choice](a, b)
+        except ZeroDivisionError:
+            print("Error: cannot divide by zero.")
+            continue
+        print("Result:", result)
 
 if __name__ == "__main__":
     main()
