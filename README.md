@@ -1,6 +1,11 @@
 # Basic-Calculator
 
-A simple menu-driven calculator in Python that performs addition, subtraction, multiplication and division.
+A simple menu-driven calculator in Python that performs addition, subtraction, multiplication, division and modulus.
+
+## Features
+- Addition, subtraction, multiplication, division
+- Modulus (remainder of a division), e.g. 10 % 3 = 1
+- Handles division by zero and invalid input
 
 ## How to Run
 
